@@ -6,7 +6,7 @@ on:
     types: [published]
 
 env:
-  DOCKER_USER: horrorbot
+  DOCKER_USER: horrorautobot
   DOCKER_REPOSITORY: mongodb-php-gui
 
 jobs:
